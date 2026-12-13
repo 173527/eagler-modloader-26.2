@@ -164,6 +164,7 @@ jobs:
             sed -i 's/^  if (diagnostic) {$/  if (false) {/' wasm-toolchain/link-server-standalone.js
             grep -q '^  if (false) {$' wasm-toolchain/link-server-standalone.js
           fi
+          sed -i 's/const target = 76_000_000;/const target = 180_000_000;/' wasm-toolchain/build-single-html.js
           node wasm-toolchain/build-single-html.js $FAST --output ../out/eaglercraft-26.2-modded.html
           python3 ../loader/inject-addons.py ../addons ../out/eaglercraft-26.2-modded.html
           grep -v '^#' ../eml/disabled-injectors.txt > ../out/turned-off-injectors.txt 2>/dev/null || true
