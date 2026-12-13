@@ -25,3 +25,4 @@ impact-frames-pvp        # Impact Frames
 # desktop OpenGL code the browser doesn't have). Replay Mod's video export also needs ffmpeg.
 # replaymod
 # sodium
+3dskinlayers
